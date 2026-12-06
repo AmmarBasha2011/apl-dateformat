@@ -1,0 +1,20 @@
+{
+  "name": "dateformat",
+  "package": "dateformat",
+  "version": "1.0.0",
+  "title": "مكتبة dateformat — مكتبة dateformat للغة APL للغة APL",
+  "description": "مكتبة dateformat للغة APL. كلمات عربية للغة APL تلف حزمة dateformat.",
+  "entry": "dateformat_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dateformat"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dateformat"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dateformat"
+}
