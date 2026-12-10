@@ -3,7 +3,7 @@
  "package": "dateformat",
  "version": "1.0.0",
  "title": "مكتبة dateformat للغة APL",
- "description": "مكتبة dateformat للغة APL. كلمات عربية للغة APL تلف حزمة dateformat.",
+ "description": "تحليل التواريخ وتنسيقها بسرعة بأسماء عربية: أجزاء فرق التوقيت وقيمها.",
  "entry": "dateformat_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
